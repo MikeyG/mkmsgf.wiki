@@ -1,7 +1,5 @@
 The following is from the OS/2 Tools Reference book that is included with the OS/2 Tookit. My additional comments are mark with a bold **Mike Note:**.  
 
-[[_TOC_]]
-
 ## Syntax
 ~~~~
 MKMSGF infile outfile [options] 
