@@ -1,3 +1,6 @@
+The MAB test file:
+
+~~~~
 ; This is a sample of an input
 ; message file for component MAB
 ; starting with three comment lines.
@@ -19,3 +22,4 @@ MAB0111I: Info with 0 at end%0
 MAB0112W: Warn with 0 at end%0
 MAB0113E: Err with 0 at end%0
 MAB0114H: Hlp with 0 at end %0
+~~~~
