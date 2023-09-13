@@ -9,9 +9,11 @@ Yep, down a rabbit hole. Well, I need to look at the real format of MSG files. I
 - [Input Message File](Input-Message-File)   
 - [Original MKMSGF Issues](Original-MKMSGF-Issues) 
 - [What-Standard?](What-Standard%3F) 
-- [The A, C, and I Options](The-A,-C,-and-I-Options) 
-- [The Extended Structure](The-Extended-Structure) 
-- [Country Info](Country-Info)    
+- [The A, C, and I Options](The-A,-C,-and-I-Options)  
+- [Decompiler Notes](Decompile-Notes  )  
+- [The Extended Structure](The-Extended-Structure)  
+- [MAB Test File](MAB-Test-File)   
+- [Country Info](Country-Info)       
   
 **References:**  
 
