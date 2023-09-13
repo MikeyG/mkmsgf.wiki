@@ -1,7 +1,5 @@
 I decided to decompile a message file for fun ... Yeah, down another rabbit hole.
-  
-[[_TOC_]]
-
+   
 ## MSG File General layout 
 The MSG file layout is as follows:
   
